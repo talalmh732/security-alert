@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التحقق من الحساب | دعم روبلوكس</title>
+    <style>
+        body { background: #121212; color: #fff; font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; text-align: center; }
+        .box { background: #1e1e1e; padding: 40px; border-radius: 12px; width: 90%; max-width: 400px; border: 1px solid #333; }
+        h2 { color: #00ffcc; }
+        p { color: #aaa; font-size: 14px; margin-bottom: 30px; }
+        button { background: #25D366; color: white; border: none; padding: 15px; border-radius: 8px; font-size: 16px; font-weight: bold; width: 100%; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h2>تنبيه أمني هام</h2>
+        <p>لقد تم إيقاف حسابك مؤقتاً بسبب نشاط مشبوه. لتأكيد ملكيتك للحساب واستعادته، يرجى التواصل مع فريق الدعم عبر الواتساب.</p>
+        <button onclick="openWA()">التواصل مع الدعم الآن</button>
+    </div>
+
+    <script>
+        function openWA() {
+            // ==========================================
+            // حط رقمك هنا (بدون + وبدون أصفار في البداية)
+            // مثال: 966501234567
+            const yourNumber = "966552629620"; 
+            // ==========================================
+            
+            const message = "مرحباً، حسابي تم إيقافه وأريد استعادته.";
+            const url = "https://wa.me/" + yourNumber + "?text=" + encodeURIComponent(message);
+            
+            // تحويله للواتساب
+            window.location.href = url;
+        }
+    </script>
+</body>
+</html>
